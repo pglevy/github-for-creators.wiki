@@ -90,6 +90,8 @@
         - Version history for each page
         - Custom sidebar and footer
         - Public URL for each page
+    - Gotchas
+        - Dashes (other characters in titles?)
 - Discussions
     - Get your community talking to each other
     - Q&A format with ability to mark questions as answered
