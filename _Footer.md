@@ -1,3 +1,3 @@
-- [Home](Home.md)
-- [About](About.md)
-- [Contact](Contact.md)
+- [Home](Home)
+- [About](About)
+- [Contact](Contact)
