@@ -6,7 +6,8 @@ Coffee is a brewed drink prepared from roasted coffee beans, the seeds of berrie
 
 ![Cup of coffee next to coffee beans on a table](images/julia-florczak-Y6O6PHJRQms-unsplash.jpg)
 
-*Cup of coffee next to coffee beans on a table*{: .text-center}
+*Cup of coffee next to coffee beans on a table*
+{: .text-center}
 
 ---
 
