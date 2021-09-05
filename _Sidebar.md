@@ -1,3 +1,3 @@
-- [Caffè Americano](Caffè-Americano.md)
-- [Espresso](Espresso.md)
-- [Latte](Latte.md)
+- [Caffè Americano](Caffè-Americano)
+- [Espresso](Espresso)
+- [Latte](Latte)
