@@ -28,6 +28,10 @@
 - Gists
 - Built-in text editor (VS Code)
 
+## Quirks
+
+- Although Markdown is supported nearly everywhere you can enter text, the visual editing controls vary. (For example, links)
+
 # Learning to speak Markdown, the language of GitHub
 
 - Traditional content editors: mixing content and presentation
@@ -75,7 +79,11 @@
     - Makes it super easy to build community-based web
     - Can all be done in the browser, multiple editors, version history
     - Idea: Tool that takes GH Wiki content and presents as a standalone website?
-    - Example: https://github.com/golang/go/wiki
+    - Examples:
+        - https://github.com/golang/go/wiki
+        - https://github.com/Netflix/Hystrix/wiki
+        - https://github.com/d3/d3/wiki
+        - 
     - You get this built in:
         - Sidebar navigation
         - Search
@@ -95,6 +103,8 @@
     - Difference between other people contributing to your creation or using your creation as a starting point for their own creations
     - Provides one-click setup for using your repo as a starting point
     - Using other repos as starting points
+- Gists
+    - 
 
 # Creating content
 
@@ -131,3 +141,7 @@
 
 - Private repos
 - Large files
+
+## (Potential) Resources
+
+- [Learning GitHub playlist](https://www.youtube.com/watch?v=M9uTajSRytE&list=PLyuRouwmQCjlxyO-45o53YCWjBCM-fA7L&t=0s) (YouTube)
