@@ -4,7 +4,7 @@ Caffè Americano (also known as Americano or American; Italian pronunciation: [k
 
 In Italy, caffè americano could mean either espresso with hot water or filtered coffee (caffè all'americana).
 
-![Brewed espresso pouring out of espresso machine](/images/blake-richard-verdoorn-gM-RfQsZK98-unsplash.jpg)
+![Brewed espresso pouring out of espresso machine](images/blake-richard-verdoorn-gM-RfQsZK98-unsplash.jpg)
 
 ## Origin
 The term "Americano" means "American", and derives from American Spanish, dating to the 1970s,[1](#references) or from Italy.[2](#references) The term "caffè Americano" specifically is Italian for "American coffee".[3](#references) There is a popular, but unconfirmed, belief that the name has its origins in World War II when American G.I.s in Italy would dilute espresso with hot water to approximate the coffee to which they were accustomed.[4](#references)
