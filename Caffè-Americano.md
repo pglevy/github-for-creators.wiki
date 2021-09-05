@@ -13,7 +13,7 @@ And in Maugham's short story "The Wash-Tub" from 1929, taking place in Positano,
 
 ## References
 
-[1]. "Americano". Oxford Dictionary of English. 2013. Retrieved December 3, 2013.
-[2]. "Americano". Collins English Dictionary. 2014. Retrieved March 22, 2014.
-[3]. Allerton, David J. (2010). I Only Have a Kitchen Because It Came with the House. The Foodies Handbook. p. 26. ISBN 9781446130018. Retrieved October 19, 2014. An espresso coffee diluted with hot water and containing no milk. An Italian term literally meaning ‘American coffee’
-[4]. Coyle, Cleo (2009). Holiday Grind - a coffeehouse mystery. Berkley Publishing Group. p. 228. ISBN 9781101151143. Retrieved November 2, 2016. caffe Americano, Americano—The Italian answer to American-style drip coffee. An espresso diluted with hot water. It has a similar strength to drip coffee but a different flavor. The drink’s origin dates back to World War II when American GIs stationed in Italy added hot water to their espressos to create a drink closer to the type of coffee they were used to back home.
+- [1]. "Americano". Oxford Dictionary of English. 2013. Retrieved December 3, 2013.
+- [2]. "Americano". Collins English Dictionary. 2014. Retrieved March 22, 2014.
+- [3]. Allerton, David J. (2010). I Only Have a Kitchen Because It Came with the House. The Foodies Handbook. p. 26. ISBN 9781446130018. Retrieved October 19, 2014. An espresso coffee diluted with hot water and containing no milk. An Italian term literally meaning ‘American coffee’
+- [4]. Coyle, Cleo (2009). Holiday Grind - a coffeehouse mystery. Berkley Publishing Group. p. 228. ISBN 9781101151143. Retrieved November 2, 2016. caffe Americano, Americano—The Italian answer to American-style drip coffee. An espresso diluted with hot water. It has a similar strength to drip coffee but a different flavor. The drink’s origin dates back to World War II when American GIs stationed in Italy added hot water to their espressos to create a drink closer to the type of coffee they were used to back home.
