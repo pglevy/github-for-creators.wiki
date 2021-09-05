@@ -149,3 +149,4 @@
 - [Learning GitHub playlist](https://www.youtube.com/watch?v=M9uTajSRytE&list=PLyuRouwmQCjlxyO-45o53YCWjBCM-fA7L&t=0s) (YouTube)
 - [Full GitHub-flavored Markdown spec](https://github.github.com/gfm/)
     - Reference links don't seem to work
+- [HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML) (Mozilla)
